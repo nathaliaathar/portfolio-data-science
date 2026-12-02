@@ -1,5 +1,5 @@
 [![author](https://img.shields.io/badge/Author-Nathalia&nbsp;Aben&nbsp;Athar-6D28D9.svg)](https://www.linkedin.com/in/nathalia-aben-athar-897baa1a9)
-[![projects](https://img.shields.io/badge/Projects-1-4C1D95.svg)](#projects)
+[![projects](https://img.shields.io/badge/Projects-2-4C1D95.svg)](#projects)
 
 # Data science portfolio
 
@@ -28,6 +28,13 @@ A complete list is in each project's README.
   [![streamlit app](https://img.shields.io/badge/-Streamlit%20app-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)](https://customer-churn-prediction-in-saas.streamlit.app/)
   [![code](https://img.shields.io/badge/-Code%20%26%20notebooks-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-churn-prediction-in-saas#readme)
   [![article](https://img.shields.io/badge/-Read%20the%20article-6D28D9?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/nathaliaathar/customer-churn-prediction-in-saas/blob/main/reports/Article.md)
+
+- [Mall customer offers](https://github.com/nathaliaathar/customer-segmentation-supermarket)
+  > Splits 200 mall customers into five offer groups. Income and the spending score correlate at 0.01. Two groups earn about $87k and $89k, with scores of 82 and 17, so one high-income campaign would mix the customers to protect with the customers to test.
+  >
+  > **Skills:** customer segmentation, preprocessing, PCA, K-means, and a pre-registered offer test.
+
+  [![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-segmentation-supermarket#readme)
 
 ## Let's connect
 
