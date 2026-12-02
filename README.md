@@ -5,7 +5,7 @@
 
 I'm a Senior Data Analyst with five years in SaaS and cybersecurity, at Cato Networks, Similarweb, Cybersixgill, and IBM. I'm now studying Data Science and Agentic AI at Bar-Ilan University.
 
-My projects start from a business question, not a dataset: who will cancel, what drives conversion, where revenue is at risk. Each one ends with something a team can act on, such as a ranked list, a recommendation, or a dashboard, and explains its choices in plain language.
+My projects start from a business question, not a dataset: did conversion really drop, who will cancel, and who should not share an offer. Each one ends with something a team can act on, such as a ranked list, a recommendation, or a dashboard, and explains its choices in plain language.
 
 These are *some* of the tools used in the projects below:
 
@@ -20,28 +20,28 @@ A complete list is in each project's README.
 
 ## Projects
 
-- [Customer Churn Prediction in SaaS](https://github.com/nathaliaathar/customer-churn-prediction-in-saas)
-  > Ranks 100,000 subscribers by their risk of cancelling, explains why each one is on the list, and turns it into a weekly plan for a customer success team. Contacting the riskiest 20% reaches half of the customers who leave, against 20% at random.
+- [Conversion diagnosis](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis)
+  > Conversion fell 3.7 points. The drop sits in Outbound, not in who showed up, and a territory that looked guilty is not supported once Outbound is held fixed. New deals are scored on a win within 90 days, using only labels that were already known on the morning of the cutoff. The opportunities file was created with ChatGPT.
   >
-  > **Skills:** imbalanced classification, model comparison, explainable logistic regression, Streamlit dashboard.
+  > **Skills:** mix versus performance, multiple testing, a pre-registered ranking rule, and a time cutoff for the label.
+
+  [![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis#readme)
+
+- [Customer Churn Prediction in SaaS](https://github.com/nathaliaathar/customer-churn-prediction-in-saas)
+  > Ranks 100,000 subscribers by cancellation risk and keeps the model a manager can read. Contacting the riskiest 20% reaches half of the customers who leave, against 20% at random. A month without a login means 3.6 times the churn of someone active this week.
+  >
+  > **Skills:** imbalanced classification, average precision, probability calibration, Streamlit.
 
   [![streamlit app](https://img.shields.io/badge/-Streamlit%20app-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)](https://customer-churn-prediction-in-saas.streamlit.app/)
   [![code](https://img.shields.io/badge/-Code%20%26%20notebooks-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-churn-prediction-in-saas#readme)
   [![article](https://img.shields.io/badge/-Read%20the%20article-6D28D9?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/nathaliaathar/customer-churn-prediction-in-saas/blob/main/reports/Article.md)
 
 - [Mall customer offers](https://github.com/nathaliaathar/customer-segmentation-supermarket)
-  > Splits 200 mall customers into five offer groups. Income and the spending score correlate at 0.01. Two groups earn about $87k and $89k, with scores of 82 and 17, so one high-income campaign would mix the customers to protect with the customers to test.
+  > Six groups, not one campaign for high income. Income and the spending score correlate at 0.01. Two groups earn about $87k and $89k, with scores of 82 and 17. Gender stays out of the model. Splitting the quiet high earners gives 16 people per arm, enough to see a large gap and not enough to prove a small one is absent.
   >
-  > **Skills:** customer segmentation, preprocessing, PCA, K-means, and a pre-registered offer test.
+  > **Skills:** K-means on the scaled columns, stability across resamples, and a test sized before anyone reads a null.
 
   [![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-segmentation-supermarket#readme)
-
-- [Conversion diagnosis](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis)
-  > Conversion fell 3.7 points, and the drop sits in Outbound, not in the mix of deals. The diagnosis is right in 299 of 300 hidden scenarios, against 169 for a quarter-over-quarter read. The opportunities file was created with ChatGPT.
-  >
-  > **Skills:** conversion diagnosis, mix versus performance, logistic regression, and stability checks against a win-rate table.
-
-  [![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis#readme)
 
 ## Let's connect
 
