@@ -1,5 +1,5 @@
 [![author](https://img.shields.io/badge/Author-Nathalia&nbsp;Aben&nbsp;Athar-6D28D9.svg)](https://www.linkedin.com/in/nathalia-aben-athar-897baa1a9)
-[![projects](https://img.shields.io/badge/Projects-2-4C1D95.svg)](#projects)
+[![projects](https://img.shields.io/badge/Projects-3-4C1D95.svg)](#projects)
 
 # Data science portfolio
 
@@ -35,6 +35,13 @@ A complete list is in each project's README.
   > **Skills:** customer segmentation, preprocessing, PCA, K-means, and a pre-registered offer test.
 
   [![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-segmentation-supermarket#readme)
+
+- [Conversion diagnosis](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis)
+  > Conversion fell 3.7 points, and the drop sits in Outbound, not in the mix of deals. The diagnosis is right in 299 of 300 hidden scenarios, against 169 for a quarter-over-quarter read. The opportunities file was created with ChatGPT.
+  >
+  > **Skills:** conversion diagnosis, mix versus performance, logistic regression, and stability checks against a win-rate table.
+
+  [![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis#readme)
 
 ## Let's connect
 
